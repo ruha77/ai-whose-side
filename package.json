@@ -1,0 +1,1 @@
+{"name":"ai-whose-side","private":true,"scripts":{"start":"node server.js","test":"node test/smoke.mjs"},"type":"module","version":"0.1.0"}
